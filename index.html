@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Comment on web paragraphs, reply to other readers and keep private notes with echo., a Chrome extension currently in development.">
+  <meta name="description" content="Talk about the exact passage you’re reading. Join a discussion, share it, or leave yourself a private note with the echo. Chrome extension.">
   <meta name="robots" content="noindex, nofollow">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#181917">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-  <title>echo. extension — Comment on the part you mean</title>
+  <title>echo. for Chrome — Discussions and private notes beside the text</title>
   <link rel="icon" href="assets/echo-logo.jpg" type="image/jpeg">
   <link rel="stylesheet" href="site.css">
   <script src="site.js" defer></script>
@@ -33,16 +33,19 @@
 <main id="main" class="wrap">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-copy">
-      <div class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Comments for the pages you read</div>
-      <h1 id="hero-title">Ever wanted to reply<br><span>to a paragraph?</span></h1>
-      <p>echo. lets you comment right beside the words that caught your attention. Read other people’s takes, join a discussion, or save a note for later.</p>
-      <div class="actions"><a class="button" href="#how-it-works">See how it works <span aria-hidden="true">↓</span></a><a class="text-link" href="releases.html">Release status <span aria-hidden="true">↗</span></a></div>
-      <small class="hero-note">A Chrome extension, currently in development.</small>
+      <div class="eyebrow">A reading extension for Chrome</div>
+      <h1 id="hero-title">Talk about the line<br><span>that made you pause.</span></h1>
+      <p>You get to a paragraph and think, “Wait, what did they mean by that?” Ask right there with echo. Join the discussion next to the text, follow a reader whose replies you like, or leave yourself a private note.</p>
+      <div class="actions">
+        <a class="button" href="#how-it-works">See how it works <span aria-hidden="true">↓</span></a>
+        <a class="text-link" href="releases.html">Release status <span aria-hidden="true">↗</span></a>
+      </div>
+      <small class="hero-note">The first public beta is in testing.</small>
     </div>
-    <div class="preview" aria-label="Interactive illustration of a passage with an echo. discussion">
-      <div class="preview-label"><span>A COMMENT, IN CONTEXT</span><span>Illustrative preview</span></div>
+    <div class="preview" role="region" aria-label="Example discussion and private note">
+      <p class="preview-label">Try the discussion and note preview</p>
       <div class="reading-card">
-        <div class="reading-top" aria-hidden="true"><i></i><i></i><i></i><span>An example of echo. in use</span></div>
+        <div class="reading-top" aria-hidden="true"><i></i><i></i><i></i></div>
         <div class="article-preview">
           <div class="article-heading"><img class="reading-mascot" src="assets/echo-logo.jpg" width="108" height="108" alt="echo. mascot holding a brush"><div><div class="article-kicker">Example article</div><h2 class="article-title">Why I stopped finishing every book</h2></div></div>
           <p class="article-intro">For years, I treated an unfinished book as a small failure. Then I noticed how often I was reading just to reach the last page.</p>
@@ -54,29 +57,48 @@
           </div>
           <div id="demo-discussion" class="demo-panel" data-demo-panel role="region" aria-label="Sample discussion">
             <div class="demo-author"><span class="avatar" aria-hidden="true">M</span><div><span class="author-name">Maya</span><span class="author-handle">@maya</span></div></div>
-            <p>I needed to hear this. I’ve been stuck on the same book for a month.</p>
+            <p>I used to finish books just so I could cross them off a list. Now I keep a list of the ones I actually want to reread.</p>
           </div>
           <div id="demo-note" class="demo-panel" data-demo-panel role="region" aria-label="Sample private note" hidden>
-            <span class="note-label"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg> A note to yourself</span><p class="note-example">If I’m not enjoying a book, it’s fine to leave it unfinished.</p>
+            <span class="note-label"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg> A note to yourself</span><p class="note-example">Try setting aside the book on my nightstand for a week. See if I miss it.</p>
           </div>
         </div>
       </div>
-      <small class="preview-caption">Example article and fictional comments. Nothing is posted from this preview.</small>
+      <small class="preview-caption">The article, discussion and note are fictional examples.</small>
     </div>
   </section>
   <section id="how-it-works" class="how-section section-line" aria-labelledby="how-title">
-    <h2 id="how-title" class="section-heading">Keep the discussion next to the thing you’re discussing.</h2>
+    <h2 id="how-title" class="section-heading">How it works</h2>
     <div class="steps">
-      <article><span class="step-number">01</span><h3>Comment on the part you mean.</h3><p>A whole article can raise a dozen different questions. Start with the paragraph you want to talk about.</p></article>
-      <article><span class="step-number">02</span><h3>See what other readers think.</h3><p>Read the replies, add your own, or leave a reaction when someone says it better than you could.</p></article>
-      <article><span class="step-number">03</span><h3>Some thoughts are just for you.</h3><p>Save a note alongside the passage when it’s something you want to keep for yourself rather than post publicly.</p></article>
+      <article>
+        <h3>Find the passage</h3>
+        <p>On a supported page, open the marker beside a paragraph. You can select a few words if there’s a particular phrase you want to discuss.</p>
+      </article>
+      <article>
+        <h3>Keep the conversation going</h3>
+        <p>Reply, react, or share an eligible discussion with another reader in echo. If a discussion supports public sharing, you can create a link and turn it off later.</p>
+      </article>
+      <article>
+        <h3>Leave something for later</h3>
+        <p>Save a discussion to a collection. If you’re still thinking something through, jot down a private note beside the passage.</p>
+      </article>
     </div>
   </section>
   <section class="privacy-strip" aria-labelledby="privacy-title">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3 4 6v6c0 4 5 7 8 9 3-2 8-5 8-9V6z"/><path d="m8.5 12 2.2 2.2 4.8-4.8"/></svg><div><h2 id="privacy-title">You choose what becomes a comment.</h2><p>Comments are public. Notes stay in your account. The privacy policy explains how both are stored.</p></div><a class="text-link" href="privacy.html">Read the privacy policy <span aria-hidden="true">↗</span></a>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3 4 6v6c0 4 5 7 8 9 3-2 8-5 8-9V6z"/><path d="m8.5 12 2.2 2.2 4.8-4.8"/></svg>
+    <div>
+      <h2 id="privacy-title">Private notes and privacy controls</h2>
+      <p>Private notes are stored on our servers and available when you sign in. Other readers can see public comments and replies.</p>
+      <p>On a supported page where echo. is enabled, it sends the address, title and a text fingerprint to find discussions. You can switch echo. off for a site, export your data or request account deletion.</p>
+    </div>
+    <a class="text-link" href="privacy.html">Read the privacy policy <span aria-hidden="true">↗</span></a>
   </section>
   <section class="release-teaser" aria-labelledby="release-title">
-    <div><div class="eyebrow"><span class="status-dot" aria-hidden="true"></span> In development</div><h2 id="release-title">The first beta isn’t ready yet.</h2><p>We’re still testing echo. before opening it up. When it’s ready, you’ll find the download, release notes and installation instructions here.</p></div><a class="text-link" href="releases.html">View releases <span aria-hidden="true">→</span></a>
+    <div>
+      <h2 id="release-title">Installing the first beta</h2>
+      <p>We’re testing the first public beta. When it opens, the releases page will have installation instructions and a list of what’s new.</p>
+    </div>
+    <a class="text-link" href="releases.html">Check for a release <span aria-hidden="true">→</span></a>
   </section>
 </main>
 <footer class="site-footer">
