@@ -43,8 +43,6 @@
 #support-privacy { margin-top: 6px; font-size: 12px; }
 #support-handoff { margin-block: 20px 10px; }
 .support-card button { cursor: pointer; }
-.support-card .support-secondary { border-color: #62655a; background: transparent; color: var(--text); }
-.support-card .support-secondary:hover { background: var(--raised); }
 .support-card .support-copy { padding: 0; border: 0; background: transparent; text-decoration: underline; }
 .support-card .support-copy:hover { color: var(--text); }
 #support-status:not(:empty) { color: var(--green); font-size: 13px; }

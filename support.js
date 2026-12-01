@@ -26,14 +26,6 @@
     window.open(compose.href, '_blank', 'noopener,noreferrer');
   });
 
-  byId('support-outlook').addEventListener('click', () => {
-    const compose = new URL('https://outlook.live.com/mail/0/deeplink/compose');
-    compose.search = new URLSearchParams({
-      to: address, subject, body: message.value.trim()
-    }).toString();
-    window.open(compose.href, '_blank', 'noopener,noreferrer');
-  });
-
   async function copy(value, confirmation) {
     try {
       await navigator.clipboard.writeText(value);
