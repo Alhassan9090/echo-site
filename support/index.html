@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Report a problem or send a suggestion to the echo. extension team.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#181917">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Support — echo. extension</title>
+  <link rel="icon" href="/assets/echo-logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="/site.css">
+  <link rel="stylesheet" href="/support.css">
+  <script src="/support.js" defer></script>
+  <link rel="canonical" href="https://echoextension.online/support/">
+  <script src="/canonical-route.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="echo. extension home">
+      <img src="/assets/echo-logo.jpg" width="40" height="40" alt="">
+      <span class="wordmark">echo.</span><span class="brand-kind">extension</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/#how-it-works">Features</a>
+      <a href="/releases/">Releases</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+      <a class="nav-support" href="/support/" aria-current="page">Support</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <div class="page-intro">
+    <h1 id="support-title">Contact echo.</h1>
+    <p>Email us at <strong id="support-address">support@echoextension.online</strong>.</p>
+  </div>
+  <section class="support-card" aria-labelledby="support-title">
+    <nav class="support-modes" aria-label="Message type">
+      <a class="text-link" id="support-problem" href="/support/?type=problem">Report a problem</a>
+      <a class="text-link" id="support-suggestion" href="/support/?type=suggestion">Send a suggestion</a>
+    </nav>
+    <div id="support-tools" hidden>
+      <p id="support-prompt">What were you trying to do, and what happened instead? If it only happens on one page, you can include its address.</p>
+      <p><strong>For example</strong> <span id="support-example">“I clicked the marker next to a paragraph on Wikipedia. The panel opened and stayed blank.”</span></p>
+      <label for="support-message">Message <span>(optional)</span></label>
+      <textarea id="support-message" rows="5" maxlength="1000" autocomplete="off" aria-describedby="support-privacy"></textarea>
+      <p id="support-privacy">Leave out passwords, sign-in codes and anything you want to keep private.</p>
+      <p id="support-handoff">Open your draft in Gmail, then send it from your account.</p>
+      <div class="support-actions">
+        <button class="button" type="button" id="support-gmail">Open in Gmail</button>
+      </div>
+      <div class="support-actions">
+        <button class="text-link support-copy" type="button" id="support-copy-address">Copy email address</button>
+        <button class="text-link support-copy" type="button" id="support-copy-details">Copy email details</button>
+      </div>
+      <p id="support-status" role="status"></p>
+      <div id="support-fallback" hidden>
+        <label for="support-copy-text">Copy this text</label>
+        <textarea id="support-copy-text" rows="4" readonly></textarea>
+      </div>
+    </div>
+    <noscript><p>Open your webmail and use the address above to send your report or suggestion.</p></noscript>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-top">
+    <div class="footer-brand"><a class="brand" href="/" aria-label="echo. home"><span class="wordmark">echo.</span></a></div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="/releases/">Releases</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
