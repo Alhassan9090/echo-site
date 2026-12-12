@@ -225,3 +225,16 @@ h1, h2, h3 { line-height: 1.15; }
   :root { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+.secondary-button { color: var(--text, #f1f0e9); background: #242620; border-color: #65685d; }
+.secondary-button:hover { color: #fffdf0; background: #30332a; border-color: #93968a; }
+.release-actions { display: flex; align-items: center; gap: 8px 20px; flex-wrap: wrap; }
+.manual-link { text-decoration: underline; text-underline-offset: 4px; }
+.manual-link span { display: inline-block; margin-left: 2px; }
+.manual-intro > a { margin-bottom: 9px; }
+.manual-download { margin-bottom: 60px; }
+.manual-steps { padding-left: 22px; margin-block: 25px; font-size: 14px; }
+.manual-steps li + li { margin-top: 9px; }
+.manual-steps code { overflow-wrap: anywhere; }
+.manual-download p + p { margin-top: 12px; }
+@media (max-width: 440px) { .hero .actions { column-gap: 10px; } .hero .button { padding-inline: 12px; gap: 7px; } }
